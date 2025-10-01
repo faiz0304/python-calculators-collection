@@ -1,0 +1,98 @@
+# calculators.yml
+project: Python Calculator Collection
+version: 1.0
+author: Faiz Ur Rehman Ashrafi
+created: 2025-10-01
+python_version: "3.13"
+description: |
+  Four progressive Python calculator examples that demonstrate increasing
+  levels of structure and features: basic conditionals, looped advanced
+  operations, modular functions with history, and dictionary-based function
+  dispatch for clean extensibility.
+
+files:
+  - filename: 01_basic_calculator.py
+    level: 1
+    title: "Simple Calculator"
+    description: "Basic two-number calculator using if-elif-else; supports add, subtract, multiply, divide; handles division by zero."
+    features:
+      - addition
+      - subtraction
+      - multiplication
+      - division
+    run: "python 01_basic_calculator.py"
+
+  - filename: 02_advanced_ifelse_calculator.py
+    level: 2
+    title: "Advance using If-Else Calculator"
+    description: "Looped calculator with extended operations and quit option; uses if-else branching."
+    features:
+      - addition
+      - subtraction
+      - multiplication
+      - division
+      - quotient (//)
+      - remainder (%)
+      - percentage (num1 / num2 * 100)
+      - looped menu
+    run: "python 02_advanced_ifelse_calculator.py"
+
+  - filename: 03_functions_calculator.py
+    level: 3
+    title: "Advance Using Functions Calculator"
+    description: "Modular calculator using functions; maintains a history list and supports using last result."
+    features:
+      - addition
+      - subtraction
+      - multiplication
+      - division
+      - quotient (//)
+      - remainder (%)
+      - percentage
+      - show_history
+      - use_last_result
+    run: "python 03_functions_calculator.py"
+
+  - filename: 04_dict_functions_calculator.py
+    level: 4
+    title: "Advance Using Dictionary with Functions Calculator"
+    description: "Dictionary-based function dispatch for concise mapping of menu choices to operations; most extensible version."
+    features:
+      - addition
+      - subtraction
+      - multiplication
+      - division
+      - quotient (//)
+      - remainder (%)
+      - percentage
+      - show_history
+      - use_last_result
+      - dictionary_mapping
+    run: "python 04_dict_functions_calculator.py"
+
+features_comparison:
+  headers:
+    - Feature
+    - v1 Basic
+    - v2 Advanced If-Else
+    - v3 Functions
+    - v4 Dict + Functions
+  rows:
+    - ["Addition, Subtraction", "Yes", "Yes", "Yes", "Yes"]
+    - ["Multiplication, Division", "Yes", "Yes", "Yes", "Yes"]
+    - ["Quotient (//)", "No", "Yes", "Yes", "Yes"]
+    - ["Remainder (%)", "No", "Yes", "Yes", "Yes"]
+    - ["Percentage", "No", "Yes", "Yes", "Yes"]
+    - ["History", "No", "No", "Yes", "Yes"]
+    - ["Use last result", "No", "No", "Yes", "Yes"]
+    - ["Dictionary mapping", "No", "No", "No", "Yes"]
+    - ["Quit option", "No", "Yes", "Yes", "Yes"]
+
+notes:
+  - "All programs are written to run on Python 3.x."
+  - "Later versions (v3 and v4) append results to an in-memory history list."
+  - "Percentage operation interprets value as: num1 is what percent of num2 => (num1 / num2) * 100."
+  - "To extend v4, add a new function and map it in the `operations` dictionary."
+
+license: "MIT (modify as needed)"
+contact: "faizashrafi720@gmail.com"

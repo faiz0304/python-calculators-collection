@@ -1,0 +1,31 @@
+## Features Comparison
+
+| Feature                  | v1 Basic | v2 Advanced If-Else | v3 Functions | v4 Dict + Functions |
+|--------------------------|----------|---------------------|--------------|---------------------|
+| Addition, Subtraction    | YES      | YES                 | YES          | YES                 |
+| Multiplication, Division | YES      | YES                 | YES          | YES                 |
+| Quotient (//)            | NO       | YES                 | YES          | YES                 |
+| Remainder (%)            | NO       | YES                 | YES          | YES                 |
+| Percentage               | NO       | YES                 | YES          | YES                 |
+| History                  | NO       | NO                  | YES          | YES                 |
+| Use last result          | NO       | NO                  | YES          | YES                 |
+| Dictionary mapping       | NO       | NO                  | NO           | YES                 |
+| Quit option              | NO       | YES                 | YES          | YES                 |
+
+## Learning Path
+
+Start with v1 → Understand basic conditional logic.
+
+Move to v2 → Learn loops and extended operations.
+
+Explore v3 → Learn modular functions and state management (history).
+
+Finish with v4 → Learn dictionary mapping for clean and scalable code.
+
+## Notes
+
+All calculators include error handling for division by zero.
+
+The later versions are more modular, cleaner, and scalable.
+
+You can extend v3 and v4 easily by adding new operations.
